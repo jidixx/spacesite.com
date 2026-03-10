@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPACE.X - INTERACTIVE SYSTEM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Фоновый холст -->
+    <canvas id="mainCanvas"></canvas>
+
+    <!-- Интерфейс -->
+    <div class="interface">
+        <header>
+            <div class="logo">SPACE.X</div>
+            <nav>
+                <ul>
+                    <li><a onclick="toggleGalaxy()">ГАЛАКТИКА</a></li>
+                    <li><a onclick="changePlanet('earth', 'EARTH', '#00eaff', false)">ЗЕМЛЯ</a></li>
+                    <li><a onclick="changePlanet('mars', 'MARS', '#ff4500', false)">МАРС</a></li>
+                    <li><a onclick="changePlanet('jupiter', 'JUPITER', '#ffcc99', false)">ЮПИТЕР</a></li>
+                    <li><a onclick="changePlanet('saturn', 'SATURN', '#e3bb76', true)">САТУРН</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div id="fade-wrapper">
+            <div class="hero-text">
+                <h1 id="planet-name">EARTH</h1>
+                <p>Scroll to Explore</p>
+            </div>
+        </div>
+    </div>
+<div class="content-container">
+    <section class="info-section" id="info-earth">
+        <div class="glass-card">
+            <h2>ЗЕМЛЯ</h2>
+            <p>Единственная известная планета, на которой есть жизнь. 70% поверхности покрыто океаном. Идеальное место для твоего сайта.</p>
+            <div class="stats">
+                <span>Температура: +15°C</span>
+                <span>Радиус: 6 371 км</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section" id="info-mars">
+        <div class="glass-card">
+            <h2>МАРС</h2>
+            <p>Красная планета. Здесь находятся самые высокие горы в солнечной системе. Мы планируем колонизировать его в ближайшие десятилетия.</p>
+            <div class="stats">
+                <span>Температура: -63°C</span>
+                <span>Радиус: 3 389 км</span>
+            </div>
+        </div>
+    </section>
+</div>
+
+    <!-- Блоки для скролла -->
+    <div class="spacer"></div>
+    <div class="spacer"></div>
+
+    <!-- Подключаем логику -->
+    <script src="script.js"></script>
+</body>
+</html>
